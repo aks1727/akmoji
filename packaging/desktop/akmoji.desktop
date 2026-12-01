@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=AKmoji
+Comment=Linux emoji picker
+Exec=akmoji
+Icon=akmoji
+Terminal=false
+Type=Application
+Categories=Utility;
+StartupNotify=false
