@@ -1,0 +1,1 @@
+"""AKmoji GTK application package."""
